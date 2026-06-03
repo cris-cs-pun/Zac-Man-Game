@@ -1,0 +1,25 @@
+/* 1. Make the whole screen dark and center the content */
+body {
+    background-color: #000; /* Deep black */
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden; /* Prevents scrollbars */
+}
+
+/* 2. Style the Title */
+h1 {
+    color: yellow;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* 3. Style the Canvas board */
+canvas {
+    border: 4px solid #2121ff; /* Classic Blue Pac-Man wall color */
+    background-color: #000;
+}
